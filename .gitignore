@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.env
+state/slate_lock_verified.json
+slates/*
+!slates/.gitkeep
+data/fanduel_csvs/*
+!data/fanduel_csvs/.gitkeep
+data/perplexity_drops/*
+!data/perplexity_drops/.gitkeep
